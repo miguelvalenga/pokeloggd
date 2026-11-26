@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sua Pokédex e seu time Pokémon." />
+    <title>PokeLoggd</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/app.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <h1>PokeLoggd</h1>
+
+      <nav aria-label="Navegação principal">
+        <ul>
+          <li><a href="#">Início</a></li>
+          <li><a href="#pokedex">Pokédex</a></li>
+          <li><a href="#colecao">Meu time</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="pokedex">
+        <h2>Pokédex</h2>
+
+        <form id="form-pesquisa">
+          <h3>Pesquisar Pokémon</h3>
+
+          <div class="filtros">
+            <div class="campo">
+              <label for="pesquisa-nome">Nome:</label>
+              <input
+                type="text"
+                id="pesquisa-nome"
+                placeholder="Ex.: Pikachu"
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="campo">
+              <label for="pesquisa-numero">Número:</label>
+              <input
+                type="number"
+                id="pesquisa-numero"
+                placeholder="Ex.: 25"
+                min="1"
+                step="1"
+              />
+            </div>
+
+            <div class="campo">
+              <label for="filtro-tipo">Tipo:</label>
+              <select id="filtro-tipo">
+                <option value="">Todos os tipos</option>
+                <option value="normal">Normal</option>
+                <option value="fire">Fogo</option>
+                <option value="water">Água</option>
+                <option value="grass">Planta</option>
+                <option value="electric">Elétrico</option>
+                <option value="ice">Gelo</option>
+                <option value="fighting">Lutador</option>
+                <option value="poison">Venenoso</option>
+                <option value="ground">Terra</option>
+                <option value="flying">Voador</option>
+                <option value="psychic">Psíquico</option>
+                <option value="bug">Inseto</option>
+                <option value="rock">Pedra</option>
+                <option value="ghost">Fantasma</option>
+                <option value="dragon">Dragão</option>
+                <option value="dark">Sombrio</option>
+                <option value="steel">Metal</option>
+                <option value="fairy">Fada</option>
+              </select>
+              <small>Seleção visual por enquanto.</small>
+            </div>
+          </div>
+
+          <div class="botoes-pesquisa">
+            <button type="submit">Pesquisar</button>
+            <button type="reset" class="botao-secundario">
+              Limpar
+            </button>
+          </div>
+        </form>
+
+        <p id="mensagem-pesquisa" class="mensagem" aria-live="polite"></p>
+
+        <div id="resultado-pesquisa"></div>
+
+        <div class="seletor-geracao">
+          <label for="selecao-geracao">Selecionar geração:</label>
+
+          <select id="selecao-geracao">
+            <option value="1">1ª geração</option>
+            <option value="2">2ª geração</option>
+            <option value="3">3ª geração</option>
+            <option value="4">4ª geração</option>
+            <option value="5">5ª geração</option>
+            <option value="6">6ª geração</option>
+            <option value="7">7ª geração</option>
+            <option value="8">8ª geração</option>
+            <option value="9">9ª geração</option>
+          </select>
+        </div>
+
+        <h3 class="titulo-geracao" id="titulo-geracao">
+          Pokémon da 1ª geração
+        </h3>
+
+        <p id="mensagem-geracao" class="mensagem" aria-live="polite"></p>
+
+        <div class="grid-cards" id="grid-pokedex"></div>
+      </section>
+
+      <section id="colecao">
+        <h2>Meu time</h2>
+
+        <p id="contador-time">0 / 6 Pokémon</p>
+
+        <p id="mensagem-colecao" class="mensagem" aria-live="polite"></p>
+
+        <div class="grid-cards" id="grid-colecao"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>PokeLoggd - Sua Pokédex</p>
+    </footer>
+  </body>
+</html>

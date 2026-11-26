@@ -1,0 +1,305 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #d62839;
+  color: white;
+}
+
+header {
+  background-color: #b30d16;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 40px 5%;
+  min-height: 80vh;
+}
+
+section {
+  margin-bottom: 45px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+#form-pesquisa {
+  background-color: #b30d16;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+#form-pesquisa h3 {
+  margin-bottom: 20px;
+}
+
+.filtros {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.campo label,
+.seletor-geracao label {
+  font-weight: bold;
+}
+
+.campo input,
+.campo select,
+.seletor-geracao select {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: white;
+  color: #222222;
+  font: inherit;
+}
+
+.campo small {
+  color: #ffe0e0;
+  font-size: 12px;
+}
+
+.botoes-pesquisa {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.botoes-pesquisa button,
+.botao-card {
+  background-color: #7f0b13;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.botoes-pesquisa button:hover,
+.botao-card:hover {
+  background-color: #60080e;
+}
+
+.botoes-pesquisa .botao-secundario {
+  background-color: #5c1820;
+}
+
+.botoes-pesquisa .botao-secundario:hover {
+  background-color: #421018;
+}
+
+.mensagem {
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.sucesso {
+  color: #8dffb0;
+}
+
+.erro {
+  color: #ffb3b3;
+}
+
+.seletor-geracao {
+  background-color: #b30d16;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 25px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 450px;
+}
+
+.titulo-geracao {
+  margin-bottom: 20px;
+}
+
+#contador-time {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #b30d16;
+  padding: 25px;
+  border-radius: 10px;
+  min-width: 0;
+  text-align: center;
+}
+
+.card img {
+  width: 150px;
+  max-width: 100%;
+  height: 150px;
+  object-fit: contain;
+}
+
+.card h3 {
+  margin-top: 10px;
+  text-transform: capitalize;
+}
+
+.card p {
+  color: #eeeeee;
+  margin-top: 8px;
+}
+
+.tipos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.tipo {
+  background-color: #7f0b13;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  text-transform: capitalize;
+}
+
+.status-captura {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.card.capturado {
+  border: 2px solid #8dffb0;
+}
+
+.card.capturado .status-captura {
+  color: #8dffb0;
+}
+
+.acoes-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.acoes-card button {
+  width: 100%;
+}
+
+.botao-remover {
+  background-color: #4b1017;
+}
+
+.botao-remover:hover {
+  background-color: #310a0f;
+}
+
+.card-pesquisa {
+  max-width: 350px;
+}
+
+.vazio {
+  background-color: #b30d16;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  grid-column: 1 / -1;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
+footer {
+  background-color: #b30d16;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 900px) {
+  .grid-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  header {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .grid-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .filtros {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  .botoes-pesquisa {
+    flex-direction: column;
+  }
+
+  .botoes-pesquisa button {
+    width: 100%;
+  }
+}
